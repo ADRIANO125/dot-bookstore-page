@@ -10,7 +10,7 @@
 Today’s Dot Bookstore homepage (`index.html`) is a hand-edited static HTML and CSS page hosted on GitHub Pages. It displays a basic header, a short welcome section, and three hardcoded book cards laid out with Flexbox, with no search bar, no dynamic catalogue, and no "Notify me" form.
 
 From auditing the live page, three clear issues stand out:
-1. **Low text contrast (Accessibility):** The `.subtitle` paragraph in `index.html` uses light grey (`#999999`) on a white background (`#ffffff`), making it hard to read on mobile screens.
+1. **Low text contrast (Accessibility):** The `.subtitle` paragraph in `index.html` uses light grey (`#999999`) on a white background (`#ffffff`), falling below the WCAG 4.5:1 contrast target and making it hard to read on mobile screens.
 2. **Missing search metadata (SEO):** The `<head>` section of `index.html` has no `<meta name="description">`, so search engines cannot show a proper summary snippet.
 3. **No dynamic features or interactivity:** Book availability is typed by hand in HTML, and out-of-stock books like *The Map of Quiet Streets* have no working "Notify me" form or catalogue search.
 
